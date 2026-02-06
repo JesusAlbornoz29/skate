@@ -14,6 +14,7 @@ export const Catalog = ({ user }) => {
   const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 
   useEffect(() => {
+    console.log('Filters changed:', { styleFilter, difficultyFilter });
     fetchTricks();
   }, [styleFilter, difficultyFilter]);
 
