@@ -18,6 +18,7 @@ export const Catalog = ({ user }) => {
   }, [styleFilter, difficultyFilter]);
 
   const fetchTricks = async () => {
+    setLoading(true);
     try {
       let url = `${BACKEND_URL}/api/tricks`;
       const params = new URLSearchParams();
