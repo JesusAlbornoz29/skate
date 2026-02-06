@@ -72,7 +72,7 @@ export const Catalog = ({ user }) => {
             <label className="block text-xs font-mono uppercase tracking-widest text-gray-400 mb-2">Estilo</label>
             <Select value={styleFilter} onValueChange={setStyleFilter}>
               <SelectTrigger className="bg-[#1A1A1A] border-[#333] text-white rounded-none" data-testid="style-filter">
-                <SelectValue />
+                <SelectValue placeholder="Todos los estilos" />
               </SelectTrigger>
               <SelectContent className="bg-[#1A1A1A] border-[#333] text-white">
                 <SelectItem value="all">Todos los estilos</SelectItem>
@@ -90,7 +90,7 @@ export const Catalog = ({ user }) => {
             <label className="block text-xs font-mono uppercase tracking-widest text-gray-400 mb-2">Dificultad</label>
             <Select value={difficultyFilter} onValueChange={setDifficultyFilter}>
               <SelectTrigger className="bg-[#1A1A1A] border-[#333] text-white rounded-none" data-testid="difficulty-filter">
-                <SelectValue />
+                <SelectValue placeholder="Todas las dificultades" />
               </SelectTrigger>
               <SelectContent className="bg-[#1A1A1A] border-[#333] text-white">
                 <SelectItem value="all">Todas las dificultades</SelectItem>
